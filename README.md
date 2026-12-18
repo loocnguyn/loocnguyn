@@ -5,7 +5,7 @@
 <table><tr><td valign="top" width="33%">
 
 ### Recent releases
-* [**IELTS With Your Friends**](https://ielts-squad.vercel.app)<div align="justify">Free IELTS prep with friends.</div>
+* [**IELTS With Your Friends**](https://ielts-squad.vercel.app)<div align="justify">Free IELTS prep to practice with your friends.</div>
 </td><td valign="top" width="33%">
 
 ### Tools
