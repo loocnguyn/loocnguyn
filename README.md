@@ -10,13 +10,13 @@
 ### Tools
 <!-- blog starts -->
 * [**Doc to MD**](https://doc-to-md-three.vercel.app)<div align="justify">Turn and merge your docs, prompts into a clean single .md file.</div>
-* [**Reduce File Size**](https://example.com)<br>coming <br>soon.
-* [**Doom Scroll Maxxing**](https://example.com)<div align="justify">Watch multiple shorts at once so you can waste time more efficiently.</div>
-* [**Anonymous Insta Profile Checker**](https://example.com)<div align="justify">See your crush’s stories secretly so she never knows how weak you are.</div>
-* [**Contribution Farmers**](https://example.com)<div align="justify"><br>coming <br>soon.</div>
-* [**FromSoftware Helper**](https://example.com)<div align="justify"><br>coming <br>soon.</div>
+* **Reduce File Size**<br>coming <br>soon.
+* **Doom Scroll Maxxing**<div align="justify">Watch multiple shorts at once so you can waste time more efficiently.</div>
+* **Anonymous Insta Profile Checker**<div align="justify">View any public Instagram profile without logging in.</div>
+* **Contribution Farmers**<div align="justify"><br>coming <br>soon.</div>
+* **FromSoftware Helper**<div align="justify"><br>coming <br>soon.</div>
 </td><td valign="top" width="33%">
 
 ### Games
-* [**Path to Oblivion**](https://example.com)<br>coming soon.
+* **Path to Oblivion**<br>coming soon.
 </td></tr></table>
