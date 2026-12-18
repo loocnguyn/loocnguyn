@@ -10,5 +10,5 @@
 ### Tools
 <!-- blog starts -->
 * [**Doc to MD**](https://doc-to-md-three.vercel.app)<div align="justify">Turn and merge your docs, prompts into a clean single .md file.</div>
-* **Reduce File Size**<br>coming <br>soon.
+* [**Reduce File Size**](https://reduce-file-size.vercel.app)<div align="justify">Make PDF, Office and image files smaller, right in your browser.</div>
 </td></tr></table>
