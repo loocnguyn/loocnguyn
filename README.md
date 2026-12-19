@@ -1,5 +1,5 @@
-* [**My Terminal**](https://terminal-coral-theta.vercel.app)<div align="justify">A private terminal in the browser, to work on my stuff from any device.</div>
-* [**itch.io**](https://loocnguyn.itch.io)<div align="justify">Games I made, free to play right in your browser.</div>
+* [**My Terminal**](https://terminal-coral-theta.vercel.app) my private terminal.
+* [**itch.io**](https://loocnguyn.itch.io) games I made.
 
 **A few things I work on**
 
