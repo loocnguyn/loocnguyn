@@ -1,4 +1,3 @@
-* [**Social links**](https://loocnguyn.github.io) where to find me.
 * [**Recent Releases**](https://loocnguyn.github.io/projects/) things I made.
 * [**Public Contributions**](https://loocnguyn.github.io/prs/) what I contribute.
 
